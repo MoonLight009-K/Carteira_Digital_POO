@@ -1,11 +1,11 @@
 package javapyton;
 
-public class Cartoes {
+public class Cartao {
 
     private String nome;
     private double valor_armazenado;
 
-    Cartoes(String email, String senha) {
+    Cartao(String email, String senha) {
 		super(email, senha);
 		// TODO Auto-generated constructor stub
 	}
