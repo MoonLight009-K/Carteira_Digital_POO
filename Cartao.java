@@ -1,69 +1,16 @@
-package javapyton;
-
-public class Cartao {
+package carteira_digital;
+public abstract class Cartao {
 
     private String nome;
     private double valor_armazenado;
 
     Cartao(String email, String senha) {
-		super(email, senha);
+		super();
 		// TODO Auto-generated constructor stub
 	}
 
-    public String adicionar_cartao(String nome) {
-        if (nome == null || nome.trim().isEmpty()) {
-            return "Nome do cartão inválido.";
-        }
+    public abstract void depositar(double valor);
 
-        this.nome = nome;
-        return "Cartão adicionado com sucesso.";
-    }
+    public abstract double sacar(double valor);
 
-    public void depositar(double valor) {
-        if (valor > 0) {
-            valor_armazenado += valor;
-            System.out.println("Depósito realizado.");
-        } else {
-            System.out.println("Valor de depósito inválido.");
-        }
-    }
-
-    public double sacar(double valor) {
-        if (valor > 0 && valor <= valor_armazenado) {
-            valor_armazenado -= valor;
-            return valor;
-        }
-
-        return 0.0;
-    }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
