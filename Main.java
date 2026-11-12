@@ -1,10 +1,4 @@
-
-
-import java.util.Scanner;
-
-public class Main {
-	package carteira_digital;
-}
+package carteira_digital;
 
 import java.util.Scanner;
 
@@ -24,97 +18,79 @@ public class Main {
         String telefone = input.nextLine();
 
         Carteira_Digital carteira1 = new Carteira_Digital(email, cpf, telefone);
-
-        input.close();
-    }
-}
-	
-	
-	
-	public static void main (String)[] args) {
 		
+		String usuario = input.nextLine();
+		String senha = input.nextLine();
+
+		Acesso_Conta conta = new Acesso_Conta(usuario, senha);
 		
-		
-		 private String usuario;
-		  
-		 private String senha;
-
-		    public Acesso_Conta(String usuario, String senha) {
-		        this.usuario = usuario;
-		        this.senha = senha;
-		    }
-
-		    public void pagamento(Scanner input) {
-
-		     
-		    System.out.println(MENU DE PAGAMENTO);
-		    System.out.println("Como deseja realizar o pagamento?");
-		    System.out.println("1 - PIX");
-		    System.out.println("2 - Cart„o de crÈdito");
-		    System.out.println("3 - Cart„o de dÈbito");
-		    System.out.println("4 - Boleto");
-
-		    System.out.print("Escolha uma opÁ„o: ");
-		    int opcao = input.nextInt();
-
-		    switch (opcao) {
-
-		        case 1:
-		            System.out.println("PAGAMENTO VIA PIX");
-		            System.out.println("Escolha o tipo de chave PIX:");
-		            System.out.println("1 - E-mail");
-		            System.out.println("2 - N˙mero de telefone");
-		            System.out.println("3 - CPF");
-
-		            System.out.print("Escolha uma opÁ„o: ");
-		            string tipoPix = input.nextInt();
-
-		            input.nextLine();
-
-		            switch (tipoPix) {
-
-		            case 1:
-		                System.out.print("Digite o e-mail: ");
-		                chavePix = input.nextLine();
-		                tipoChave = "E-mail";
-		                break;
-
-		            case 2:
-		                System.out.print("Digite o n˙mero de telefone: ");
-		                chavePix = input.nextLine();
-		                tipoChave = "Telefone";
-		                break;
-
-		            case 3:
-		                System.out.print("Digite o CPF: ");
-		                chavePix = input.nextLine();
-		                tipoChave = "CPF";
-		                break;
-
-		            default:
-		                System.out.println("OpÁ„o inv·lida!");
-		                return;
-		        }
-
-		        System.out.println("CONFIRMA«√O DA CARTEIRA DIGITAL");
-		        System.out.println("Tipo de chave: " + tipoChave);
-		        System.out.println("Chave informada: " + chavePix);
-
-		        System.out.print("Essa carteira digital est· correta? (S/N): ");
-		        String confirmacao = input.nextLine();
-
-		        if (confirmacao.equalsIgnoreCase("S")) {
-		            System.out.println("Carteira digital confirmada!");
-		            System.out.println("Prosseguindo com o pagamento...");
-		        } else {
-		            System.out.println("Pagamento cancelado. Verifique os dados da carteira.");
-		        }
-
-		        break;
+		System.out.println("O que deseja fazer?"+
+		"1 - Realizar pagamento");
  
+		System.out.println("Como deseja realizar o pagamento?");
+		System.out.println("1 - PIX");
+		System.out.println("2 - Cart√£o de cr√©dito");
+		System.out.println("3 - Cart√£o de d√©bito");
+		System.out.println("4 - Boleto");
 
+		System.out.print("Escolha uma op√ß√£o: ");
+		int opcao = input.nextInt();
 
+		switch (opcao) {
 
+		    case 1:
+		        System.out.println("PAGAMENTO VIA PIX");
+		        System.out.println("Escolha o tipo de chave PIX:");
+		        System.out.println("1 - E-mail");
+		        System.out.println("2 - N√∫mero de telefone");
+		        System.out.println("3 - CPF");
 
+		    System.out.print("Escolha uma op√ß√£o: ");
+		    int tipoPix = input.nextInt();
+
+		    input.nextLine();
+		    String chavePix = null;
+		    String tipoChave = null;
+
+		    switch (tipoPix) {
+
+			    case 1:
+			        System.out.print("Digite o e-mail: ");
+			        chavePix = input.nextLine();
+			        tipoChave = "E-mail";
+			        break;
+	
+			    case 2:
+			        System.out.print("Digite o n√∫mero de telefone: ");
+			        chavePix = input.nextLine();
+			        tipoChave = "Telefone";
+			        break;
+	
+			    case 3:
+			        System.out.print("Digite o CPF: ");
+			        chavePix = input.nextLine();
+			        tipoChave = "CPF";
+			        break;
+	
+			    default:
+			        System.out.println("Op√ß√£o inv√°lida!");
+			        break;
+			    }
+
+		    System.out.println("CONFIRMA√á√ÉO DA CARTEIRA DIGITAL");
+		    System.out.println("Tipo de chave: " + tipoChave);
+		    System.out.println("Chave informada: " + chavePix);
+
+		    System.out.print("Essa carteira digital est√° correta? (S/N): ");
+		    String confirmacao = input.nextLine();
+
+		    if (confirmacao.equalsIgnoreCase("S")) {
+		        System.out.println("Carteira digital confirmada!");
+		        System.out.println("Prosseguindo com o pagamento...");
+		    } else {
+		        System.out.println("Pagamento cancelado. Verifique os dados da carteira.");
 		    }
+
+		}
+	}
 }
