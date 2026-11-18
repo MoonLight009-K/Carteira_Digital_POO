@@ -1,10 +1,10 @@
 package carteira_digital;
 public abstract class Cartao {
 
-    private String nome;
-    private double valor_armazenado;
+    protected String nome;
+    protected double valor_armazenado;
 
-    Cartao(String email, String senha) {
+    Cartao(String email, String senha, double valor_armazenado2) {
 		super();
 		// TODO Auto-generated constructor stub
 	}
