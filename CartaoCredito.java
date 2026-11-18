@@ -5,18 +5,19 @@ public class CartaoCredito extends Cartao {
     private double limiteDisponivel;
     private String numero;
     private String dataValidade;
+    private String cvv;
 
-	CartaoCredito(String email, String senha) {
-		super(email, senha);
+	CartaoCredito(String email, String senha, double valor_armazenado) {
+		super(email, senha, valor_armazenado);
 		// TODO Auto-generated constructor stub
 	}
 	
     public void depositar(double valor) {
         if (valor > 0) {
             limiteDisponivel += valor;
-            System.out.println("Depósito realizado.");
+            System.out.println("Depï¿½sito realizado.");
         } else {
-            System.out.println("Valor de depósito inválido.");
+            System.out.println("Valor de depï¿½sito invï¿½lido.");
         }
     }
 
