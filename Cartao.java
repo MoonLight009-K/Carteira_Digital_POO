@@ -4,7 +4,7 @@ public abstract class Cartao {
     protected String nome;
     protected double valor_armazenado;
 
-    Cartao(String email, String senha, double valor_armazenado2) {
+    Cartao(String email, String senha, double valor_armazenado) {
 		super();
 		// TODO Auto-generated constructor stub
 	}
